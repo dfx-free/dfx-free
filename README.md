@@ -2,10 +2,9 @@
 
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:0b3d91,100:1f6feb&height=240&section=header&text=BadhOn&fontSize=64&fontColor=ffffff&fontAlignY=42&desc=AI-Powered%20Developer&descSize=18&descAlignY=64&animation=fadeIn" width="100%" />
 
-<p>
-  <b>Websites and web apps, from idea to live product.</b><br>
-  Next.js &nbsp;·&nbsp; React &nbsp;·&nbsp; Kotlin
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&height=45&repeat=true&lines=Websites+and+web+apps+with+AI;Next.js+%7C+React+%7C+Kotlin;From+idea+to+live+product" alt="Typing animation" />
+
+<br><br>
 
 <img src="https://img.shields.io/github/followers/dfx-free?label=Followers&style=for-the-badge&color=1f6feb&labelColor=0d1117" />
 <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fdfx-free&query=%24.public_repos&label=Public%20Repos&style=for-the-badge&color=1f6feb&labelColor=0d1117" />
