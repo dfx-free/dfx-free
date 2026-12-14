@@ -2,11 +2,13 @@
 
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:0b3d91,100:1f6feb&height=240&section=header&text=BadhOn&fontSize=64&fontColor=ffffff&fontAlignY=42&desc=AI-Powered%20Developer&descSize=18&descAlignY=64&animation=fadeIn" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&height=40&lines=Building+websites+and+web+apps+with+AI;Next.js+%7C+React+%7C+Kotlin;From+idea+to+live+product" alt="Typing animation" />
+<p>
+  <b>Websites and web apps, from idea to live product.</b><br>
+  Next.js &nbsp;·&nbsp; React &nbsp;·&nbsp; Kotlin
+</p>
 
-<br>
-
-<img src="https://komarev.com/ghpvc/?username=dfx-free&label=Profile+views&color=1f6feb&style=for-the-badge" />
+<img src="https://img.shields.io/github/followers/dfx-free?label=Followers&style=for-the-badge&color=1f6feb&labelColor=0d1117" />
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fdfx-free&query=%24.public_repos&label=Public%20Repos&style=for-the-badge&color=1f6feb&labelColor=0d1117" />
 
 </div>
 
@@ -69,7 +71,7 @@
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=dfx-free&theme=tokyonight&hide_border=true&background=0d1117" height="160" />
   <br><br>
-  <img src="https://github-profile-trophy.vercel.app/?username=dfx-free&theme=darkhub&no-frame=true&no-bg=true&margin-w=10&column=4" />
+  <img src="https://ghchart.rshah.org/1f6feb/dfx-free" width="85%" />
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0b3d91,100:1f6feb&height=120&section=footer&reversal=true" width="100%" />
